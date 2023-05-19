@@ -15,7 +15,7 @@ A[Artemis] --- ACS-- Flight schedule -->C
 Tariff configures fare related information.
 
 
-## Inventory
+## Inventory(#Inventory-Management)
 
 Inventory configures inventory related information.
 
