@@ -17,7 +17,7 @@ A[Artemis] --- ACS-- Flight schedule -->C
 
 
 
-* [**Tariff**](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)        *Tariff configures fare related information.*
+* [**Tariff**](https://github.com/bobaenoto/his_trial-/wiki/Tariff)        *Tariff configures fare related information.*
      * Tariff creation
      *                                                     
      
