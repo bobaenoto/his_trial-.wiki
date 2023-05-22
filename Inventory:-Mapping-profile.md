@@ -3,8 +3,8 @@
 
 ### Contents        
 * [Use-case diagram](#Use-case-diagram)
-    * [Configure Inventory mapping profiles](##Configure-Inventory-mapping-profiles)
-    * [Apply Inventory Mapping Profile](##Apply-Inventory-Mapping-Profile)   
+    * [Configure Inventory mapping profiles](##configure-inventory-mapping-profiles)
+    * [Apply Inventory Mapping Profile](##apply-inventory-mapping-profile)   
 * [Work flow](#Work-flow)   
     * [Preconditions](###Preconditions)
     * [Triggers](###Triggers)  
