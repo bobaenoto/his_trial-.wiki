@@ -18,17 +18,17 @@ A[Artemis] --- ACS-- Flight schedule -->C
 
 
 * [**Tariff**](https://github.com/bobaenoto/his_trial-/wiki/Tariff)        *Tariff configures fare related information.*
-     * Tariff creation
-     * Tariff listing
-     * Configurations                                                    
+     * [Tariff creation](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-cretion)
+     * [Tariff listing](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-listing)
+     * [Configurations](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-configuration)                                                    
      
                                                  
                                                                    
 * [**Inventory**](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)      *Inventory configures inventory related information.*  
-     * Inventory creation
-     * Inventory management
-     * Alert profile
-     * Mapping profile                 
+     * [Inventory creation](https://github.com/bobaenoto/his_trial-/wiki/Inventory:-Inventory-creation)
+     * [Inventory management](https://github.com/bobaenoto/his_trial-/wiki/Inventory:-Inventory-management)
+     * [Alert profile](https://github.com/bobaenoto/his_trial-/wiki/Inventory:-Alert-profile)
+     * [Mapping profile](https://github.com/bobaenoto/his_trial-/wiki/Inventory:-Mapping-profile)                 
 
                                           
                                           
