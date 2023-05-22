@@ -1,0 +1,2 @@
+# About Artemis Inventory 
+ARTEMIS Inventory system is intended to aid HIS with a centralized inventory repository that can provide inventory details to other systems on real time basis and will be accessible from all overseas branch offices of HIS.
