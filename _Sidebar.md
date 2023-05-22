@@ -1,0 +1,7 @@
+  * [Home](https://github.com/bobaenoto/his_trial-/wiki/Artemis:-Table-of-contents)
+  * [Tariff](https://github.com/bobaenoto/his_trial-/wiki/Tariff)
+  * [Inventory](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)
+    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Air cache](https://github.com/bobaenoto/his_trial-/wiki/Air-cache)
