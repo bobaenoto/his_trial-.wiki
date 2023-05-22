@@ -47,21 +47,21 @@ c. Attached OPEN ID will be empty in case of new profile creation.
 d. IMS values in Configuration will be loaded from master DB for the carrier code selected.                    
 e. ACS values can be modified in two ways.                              
 Users can click the value’s box and change it manually, or                   
-Users can use '>' to shift values to the right side at once.                                           
+Users can use '>' to shift values to the right side at once.                                                           
 ![example of shifting bookingclass](https://github.com/bobaenoto/his_trial-/assets/133837467/7ff63d5f-7f17-4ff4-b782-7038be2f225d)              
-f. Memo field can be used to add any information related to the profile by IVORY user.               
-g. The value will be reset as the original values if the user clicks the Reset button. 
+f. Memo field can be used to add any information related to the profile by IVORY user.                              
+g. The value will be reset as the original values if the user clicks the Reset button.                    
 
 ### List/Search Inventory Mapping Profiles     
-![list search inventory mapping](https://github.com/bobaenoto/his_trial-/assets/133837467/e61ca626-56fc-4845-8444-f81c50ac1ce4)     
-a. Blank search is possible. Search with carrier code and/or profile name also possible.
-b. Result table will have columns as above with actions column, with icons to edit, copy and delete mapping profile.
-c. Pagination feature is also available. At a time 20 records will be shown.
+![list search inventory mapping](https://github.com/bobaenoto/his_trial-/assets/133837467/e61ca626-56fc-4845-8444-f81c50ac1ce4)                   
+a. Blank search is possible. Search with carrier code and/or profile name also possible.                   
+b. Result table will have columns as above with actions column, with icons to edit, copy and delete mapping profile.                           
+c. Pagination feature is also available. At a time 20 records will be shown.                        
 
-### Delete Inventory Mapping Profile    
-![delete mapping](https://github.com/bobaenoto/his_trial-/assets/133837467/44755a53-0c92-422d-9028-47564690a2ef)     
-a. A profile can be deleted by clicking the delete icon above a profile in the listing table. 
-b. Each time an IVORY user deletes a profile, the user will be asked to confirm the deletion. Once it is confirmed, the profile is inactive and no longer visible in the listing table.
+### Delete Inventory Mapping Profile                     
+![delete mapping](https://github.com/bobaenoto/his_trial-/assets/133837467/44755a53-0c92-422d-9028-47564690a2ef)                                
+a. A profile can be deleted by clicking the delete icon above a profile in the listing table.                        
+b. Each time an IVORY user deletes a profile, the user will be asked to confirm the deletion. Once it is confirmed, the profile is inactive and no longer visible in the listing table.                                                              
 
 ### Edit Inventory Mapping Profile   
 ![edit inventory mapping](https://github.com/bobaenoto/his_trial-/assets/133837467/e2ff6f6d-e577-4052-be3f-615b257b8bc3)                    
