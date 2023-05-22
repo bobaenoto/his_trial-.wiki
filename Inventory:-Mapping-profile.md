@@ -64,18 +64,18 @@ a. A profile can be deleted by clicking the delete icon above a profile in the l
 b. Each time an IVORY user deletes a profile, the user will be asked to confirm the deletion. Once it is confirmed, the profile is inactive and no longer visible in the listing table.
 
 ### Edit Inventory Mapping Profile   
-![edit inventory mapping](https://github.com/bobaenoto/his_trial-/assets/133837467/e2ff6f6d-e577-4052-be3f-615b257b8bc3)    
-a. Profile name is not able to modify in the edit screen.
-b. Carrier code and Configurations can be modified.
-c. Attached Open ID field contains the Open ID in which the mapping profile is used during creation. This is a non-editable field, but it will be empty if the mapping profile doesn’t use any Open ID during the creation. 
-d. Memo field can be editable by IVORY users to add profile-related information. 
-e. ‘Created By’ and ‘Last Updated By’ fields will be populated with IVORY user login information. ‘Last Updated By’ will be updated with IVORY username every time the user edits it. 
-f. IVORY user can either Save the updated profile or Cancel the changes as needed.
+![edit inventory mapping](https://github.com/bobaenoto/his_trial-/assets/133837467/e2ff6f6d-e577-4052-be3f-615b257b8bc3)                    
+a. Profile name is not able to modify in the edit screen.                     
+b. Carrier code and Configurations can be modified.                 
+c. Attached Open ID field contains the Open ID in which the mapping profile is used during creation. This is a non-editable field, but it will be empty if the mapping profile doesn’t use any Open ID during the creation.                     
+d. Memo field can be editable by IVORY users to add profile-related information.                    
+e. ‘Created By’ and ‘Last Updated By’ fields will be populated with IVORY user login information. ‘Last Updated By’ will be updated with IVORY username every time the user edits it.                            
+f. IVORY user can either Save the updated profile or Cancel the changes as needed.                  
 
-### 3.4.5 Copy Inventory Mapping Profile   
-![copy mapping profile](https://github.com/bobaenoto/his_trial-/assets/133837467/a0baf3a4-a24a-4072-9f83-9c40a115d09d) 
-a. A screen similar to ‘add mapping profile’ will appear with pre-populated carrier code and configuration of the copied profile. 
-b. IVORY user has to provide a new profile name, and can edit the carrier code and mapping before saving it.
-c. Duplicated profile names are restricted. A validation will be thrown when duplicate names are used.
+### Copy Inventory Mapping Profile                
+![copy mapping profile](https://github.com/bobaenoto/his_trial-/assets/133837467/a0baf3a4-a24a-4072-9f83-9c40a115d09d)            
+a. A screen similar to ‘add mapping profile’ will appear with pre-populated carrier code and configuration of the copied profile.             
+b. IVORY user has to provide a new profile name, and can edit the carrier code and mapping before saving it.              
+c. Duplicated profile names are restricted. A validation will be thrown when duplicate names are used.                     
 
 
