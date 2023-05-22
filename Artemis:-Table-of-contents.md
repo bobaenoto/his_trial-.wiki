@@ -7,9 +7,9 @@
 Artemis is composed of three systems as follows
 ```mermaid
 graph LR
-A[Artemis] --- Tariff-- Fare -->C[(HIS exclusive fare product)] 
-A[Artemis] --- Inventory-- Inventory -->C
-A[Artemis] --- ACS-- Flight schedule -->C
+A[Artemis] -.- Tariff-- Fare -->C[(HIS exclusive fare product)] 
+A[Artemis] -.- Inventory-- Inventory -->C
+A[Artemis] -.- ACS-- Flight schedule -->C
 ```
 
 
