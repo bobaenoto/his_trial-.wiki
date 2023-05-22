@@ -11,14 +11,17 @@ A[Artemis] --- Inventory-- Inventory -->C
 A[Artemis] --- ACS-- Flight schedule -->C
 ```
 
-## Tariff
+
+## Table of contents
+
+
+
+- [Tariff](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)
 Tariff configures fare related information.
 
 
-## [Inventory](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)
-
+- [Inventory](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)
 Inventory configures inventory related information.
 
-## Air cache
-
+- [Air cache](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)
 Air cache configures flight schedule related information which acquires from GDS
