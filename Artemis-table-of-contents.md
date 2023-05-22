@@ -31,4 +31,4 @@ A[Artemis] --- ACS-- Flight schedule -->C
 
                                           
                                           
-* [**Air cache**](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)    *Air cache configures flight schedule related information which acquires from GDS*
+* [**Air cache**](https://github.com/bobaenoto/his_trial-/wiki/Air-cache)    *Air cache configures flight schedule related information which acquires from GDS*
