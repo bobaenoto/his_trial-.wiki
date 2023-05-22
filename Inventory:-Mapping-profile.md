@@ -1,6 +1,18 @@
 # Mapping profile
 **Inventory Mapping profile** helps in automatically updating inventory details of IMS blocks with GDS inventory details based on a Booking class mapping logic. This use case describes the operations required for configuring and maintaining the Inventory Mapping profiles to be attached and applied on the inventory blocks.
 
+### Contents        
+* [Use-case diagram](#Use-case-diagram)
+    * [Configure Inventory mapping profiles](##Configure-Inventory-mapping-profiles)
+    * [Apply Inventory Mapping Profile](##Apply-Inventory-Mapping-Profile)   
+* [Work flow](#Work-flow)   
+    * [Preconditions](###Preconditions)
+    * [Triggers](###Triggers)  
+    * [Workflows](##Workflows)  
+         * [Create Inventory Mapping Profile](###Create-Inventory-Mapping-Profile)
+         * [List/Search Inventory Mapping Profiles](###List/Search-Inventory-Mapping-Profiles)
+
+
 # Use-case diagram
 ## Configure Inventory mapping profiles
 ```mermaid  
