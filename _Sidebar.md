@@ -1,5 +1,8 @@
   * [Home](https://github.com/bobaenoto/his_trial-/wiki/Artemis:-Table-of-contents)
   * [Tariff](https://github.com/bobaenoto/his_trial-/wiki/Tariff)
+    * [Tariff creation](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-cretion)
+    * [Tariff listing](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-listing)
+    * [Configurations](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-configuration)
   * [Inventory](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
