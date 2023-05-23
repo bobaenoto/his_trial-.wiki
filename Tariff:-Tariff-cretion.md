@@ -28,5 +28,7 @@ The user is prompted to enter the following data for the basic configuration of 
 **General section**　　
 _*Fields marked with ***** are Mandatory fields._
 ![tariff creation](https://github.com/bobaenoto/his_trial-/assets/133837467/44983a4e-135b-4f6c-8651-fb611fea8998)
+**Airline***: The name of the airline as reflected in the Tariff. The user needs to input it as the Airline code.     
+**Tariff Name***: Tariff name starts with the Airline code followed by ‘-‘ and name.     
 
-Tariff Name　
+　
