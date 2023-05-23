@@ -25,10 +25,18 @@ After applying rules in the S2 layer, N-Net will be changed to A-Net(Additional 
 ### Tariff creation
 The user is prompted to enter the following data for the basic configuration of the fare.
 
-**General section**　　
+### **General section**　　
 _*Fields marked with `*` are Mandatory fields._
 ![tariff creation](https://github.com/bobaenoto/his_trial-/assets/133837467/44983a4e-135b-4f6c-8651-fb611fea8998)
-**Airline***: The name of the airline as reflected in the Tariff. The user needs to input it as the Airline code.     
-**Tariff Name***: Tariff name starts with the Airline code followed by ‘-‘ and name.     
-
-　
+  
+|Field name|Descriptions/Remarks|  
+|-------------------------------|-----------------------------|   
+|**Airline*** |The name of the airline as reflected in the Tariff. The user needs to input it as the Airline code.  |  
+|**Tariff Name*** |Tariff name starts with the Airline code followed by ‘-‘ and name.|  
+|**Tariff category** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
+|**Cabin class** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
+|**Ticketing POS** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
+|**Trip type** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
+|**Tariff Name*** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
+|**Tariff Name*** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
+|**Tariff Name*** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
