@@ -26,9 +26,9 @@ After applying rules in the S2 layer, N-Net will be changed to A-Net(Additional 
 The user is prompted to enter the following data for the basic configuration of the fare.
 
 ### **General section**　　
-_*Fields marked with `*` are Mandatory fields._
+
 ![tariff creation](https://github.com/bobaenoto/his_trial-/assets/133837467/44983a4e-135b-4f6c-8651-fb611fea8998)
-  
+_*Fields marked with `*` are Mandatory fields._  
 |Field name|Descriptions/Remarks|  
 |-------------------------------|-----------------------------|   
 |**Tariff Product ID***|Auto generated based on the below conditions:<br>9-digit Unique identifier for the fare product. This is auto-generated for every new tariff added and will start from 1 at the start of a new year. <br>For example. If the new year is 2023, the fare rule ID generated should start from T23000001; if 2025, ID will start from T25000001. The two digits succeeding the letter ‘T’ will be based on the year. <br> The sequence will be up to Txx999999, after which it will be started again from Txx000001<br>|
