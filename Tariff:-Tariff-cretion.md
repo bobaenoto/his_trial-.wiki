@@ -34,7 +34,7 @@ _*Fields marked with `*` are Mandatory fields._
 |**Airline*** |The airline's name as reflected in the Tariff. The user needs to input it as the Airline code.  |  
 |**Tariff Name*** |Free text format that sets Tariff's name for easy searching. The name should start with the Airline code followed by ‘-‘ and name.|  
 |**Tariff category*** |Dropdown that categorizes as **Draft/Any/Final mode**.<br> **Draft mode(Airline)**: The fare is created based on trust with suppliers. The price is set with assuming, but it still be sellable in this state.<br> **Draft mode(HIS)**: HIS can register the tariff as draft mode even though we have not received it from suppliers yet. You can use it in the same way as the official version, although it is a provisional registration.<br>**Final mode**: HIS has obtained the tariff from suppliers and it is confirmed by them. <br>Draft(HIS), Draft(Airline) and Final will be considered for product building.<br>Ref: GitHub #42|
-|**Cabin class** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
+|**Cabin class** |Dropdown that configures cabin class as below. *The default value is Economy.<br> * economy<br> * Premium Economy<br> *Business<br> *First class<br> When the user applies tariff general configuration on inventories, tariff cabin class will be matched to inventory cabin class.| 
 |**Ticketing POS** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
 |**Trip type** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
 |**Tariff Name*** |Tariff name starts with the Airline code followed by ‘-‘ and name.| 
