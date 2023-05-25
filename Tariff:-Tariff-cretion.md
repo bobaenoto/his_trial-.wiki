@@ -47,3 +47,16 @@ _*Fields marked with `*` are Mandatory fields._
 |**Evidence**|The user can upload the evidence of fare agreement with suppliers such as PDF, word files, etc. This is used as reference for creating tariff fules|
 |**Tariff Version***|Auto generated starting from value 1.<br> User has the option to save the modified tariff using next version.|
 
+</br>
+
+### **Fare section**
+![tariff creation_fare](https://github.com/bobaenoto/his_trial-/assets/133837467/fca9f71b-1e54-44cd-9cc2-8ca22f059bff)
+* The user can enter multiple fares for different seasonality date ranges.<br> * At least one set of data must be configured. <br> * Once the user registers the fare, the data will be sorted by Start Date and End Date in ascending order (i.e., the oldest start date will be displayed first). 
+
+_*Fields marked with `*` are Mandatory fields.(NEED TO CHECK/default value also needs to check)_
+|Field name|Descriptions/Remarks|  
+|-------------------------------|-----------------------------| 
+|**Currency**|Dropdown that configures currency used in airfare.<br> You can choose Japanese Yen/Dollar/Euro/Rupee as of now. **what is default value? Yen?**|
+|**Fare Calculation Rule**|Radio buttons that choose either International Rule or LCC Rule.|
+|**Fare Pattern**|Radio buttons that choose either Date or Season Code.|
+|**Fare configuration**|
