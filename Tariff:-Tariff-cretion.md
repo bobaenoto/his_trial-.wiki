@@ -51,7 +51,9 @@ _*Fields marked with `*` are Mandatory fields._
 
 ### **Fare section**
 ![tariff creation_fare](https://github.com/bobaenoto/his_trial-/assets/133837467/fca9f71b-1e54-44cd-9cc2-8ca22f059bff)
-* The user can enter multiple fares for different seasonality date ranges.<br> * At least one set of data must be configured. <br> * Once the user registers the fare, the data will be sorted by Start Date and End Date in ascending order (i.e., the oldest start date will be displayed first). 
+* The user can enter multiple fares for different seasonality date ranges.
+* At least one set of data must be configured. 
+* Once the user registers the fare, the data will be sorted by Start Date and End Date in ascending order (i.e., the oldest start date will be displayed first). 
 
 _*Fields marked with `*` are Mandatory fields.(NEED TO CHECK/default value also needs to check)_
 |Field name|Descriptions/Remarks|  
