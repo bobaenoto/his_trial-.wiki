@@ -2,6 +2,7 @@
   * [Tariff](https://github.com/bobaenoto/his_trial-/wiki/Tariff)
     * [Tariff creation](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-cretion)
           <br>   - [General section](https://github.com/bobaenoto/his_trial-/wiki/General-section)
+          <br>   - [Fare section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)       
     * [Tariff listing](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-listing)
     * [Configurations](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-configuration)
   * [Inventory](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)
