@@ -25,6 +25,21 @@ After applying rules in the S2 layer, N-Net will be changed to A-Net(Additional 
 ### Tariff creation
 The user is prompted to enter the following data for the basic configuration of the fare.
 
+#### **Subsections** 
+Below are the names of the sections and links to their detailed pages. Click on the section you want to view.
+
+* [General section](https://github.com/bobaenoto/his_trial-/wiki/General-section)
+* [Fare section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+* [On-day section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+* [Sector charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+* [Stopover Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+* [Cover City Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+* [Buy Up Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+* [Add-on section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
+* [Specific Flight Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
+* [Advanced Purchase Days section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
+* [Blackout Dates section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
+
 ### **General section**　　
 
 ![tariff creation](https://github.com/bobaenoto/his_trial-/assets/133837467/44983a4e-135b-4f6c-8651-fb611fea8998)
