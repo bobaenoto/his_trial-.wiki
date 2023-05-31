@@ -1,4 +1,4 @@
-  * [Home](https://github.com/bobaenoto/his_trial-/wiki/Artemis:-Table-of-contents)
+  * [Artemis](https://github.com/bobaenoto/his_trial-/wiki/Artemis:-Table-of-contents)
   * [**Tariff**](https://github.com/bobaenoto/his_trial-/wiki/Tariff)
     * [Tariff creation](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-cretion)
 <br>   - [General section](https://github.com/bobaenoto/his_trial-/wiki/General-section)
