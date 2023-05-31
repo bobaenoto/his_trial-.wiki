@@ -2,8 +2,9 @@
 
 ### On-Day section
 ![tariff creation_on day](https://github.com/bobaenoto/his_trial-/assets/133837467/904ddd14-8058-4a48-8bec-da00aa7fedd4)
-＊ The section allows you to adjust rates (add an additional fee) for specific dates you specify.<br>
-*  Fields marked with `*` are Mandatory fields.(NEED TO CHECK/default value also needs to check)
+* The section allows you to adjust rates (add an additional fee) for specific dates you specify.<br>
+* Fields marked with `*` are Mandatory fields.(NEED TO CHECK/default value also needs to check)<br>
+
 |Field name|Descriptions/Remarks|  
 |-------------------------------|-----------------------------| 
 |**Currency**|Dropdown that configures currency used in airfare. You can choose Japanese Yen/Dollar/Euro/Rupee as of now.|
