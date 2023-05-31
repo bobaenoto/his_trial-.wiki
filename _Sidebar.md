@@ -7,7 +7,7 @@
 <br>   - [Sector charge section](https://github.com/bobaenoto/his_trial-/wiki/Sector-charge-section)
 <br>   - [Stopover Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
 <br>   - [Cover City Charge section](https://github.com/bobaenoto/his_trial-/wiki/Cover-city-charge-section)
-<br>   - [Buy Up Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+<br>   - [Buy Up Charge section](https://github.com/bobaenoto/his_trial-/wiki/Buy-up-charge-section)
 <br>   - [Add-on section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
 <br>   - [Specific Flight Charge section](https://github.com/bobaenoto/his_trial-/wiki/Specific-flight-charge-section) 
 <br>   - [Advanced Purchase Days section](https://github.com/bobaenoto/his_trial-/wiki/Advanced-Purchase-Days) 
