@@ -9,7 +9,7 @@
 <br>   - [Cover City Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
 <br>   - [Buy Up Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
 <br>   - [Add-on section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
-<br>   - [Specific Flight Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
+<br>   - [Specific Flight Charge section](https://github.com/bobaenoto/his_trial-/wiki/Specific-flight-charge-section) 
 <br>   - [Advanced Purchase Days section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
 <br>   - [Blackout Dates section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section) 
 
