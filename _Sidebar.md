@@ -3,7 +3,7 @@
     * [Tariff creation](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-cretion)
 <br>   - [General section](https://github.com/bobaenoto/his_trial-/wiki/General-section)
 <br>   - [Fare section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
-<br>   - [On-day section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+<br>   - [On-day section](https://github.com/bobaenoto/his_trial-/wiki/On-day-section)
 <br>   - [Sector charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
 <br>   - [Stopover Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
 <br>   - [Cover City Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
