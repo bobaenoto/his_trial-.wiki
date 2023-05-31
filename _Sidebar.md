@@ -5,7 +5,7 @@
 <br>   - [Fare section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
 <br>   - [On-day section](https://github.com/bobaenoto/his_trial-/wiki/On-day-section)
 <br>   - [Sector charge section](https://github.com/bobaenoto/his_trial-/wiki/Sector-charge-section)
-<br>   - [Stopover Charge section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
+<br>   - [Stopover Charge section](https://github.com/bobaenoto/his_trial-/wiki/Stop-over-charge-section)
 <br>   - [Cover City Charge section](https://github.com/bobaenoto/his_trial-/wiki/Cover-city-charge-section)
 <br>   - [Buy Up Charge section](https://github.com/bobaenoto/his_trial-/wiki/Buy-up-charge-section)
 <br>   - [Add-on section](https://github.com/bobaenoto/his_trial-/wiki/Add-On-charge-section) 
