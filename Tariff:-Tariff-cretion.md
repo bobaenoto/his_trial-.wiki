@@ -11,12 +11,12 @@ A((User)) ----> B([Add/create mapping profile])
 
 ```
 # Work flow
-### Preconditions
+### Pre-conditions
 * Artemis system is up and running.
 * Purchasing department user is logged in.
 
 ### Triggers
-This use case is invoked by the user when he/she chooses the option to Add Tariff data.     
+This use case is invoked by the user when he/she chooses the option to **Add Tariff data**.     
 Tariff holds the N-Net amount(Natural Net) i.e. the original amount from airlines.    
 After applying rules in the S2 layer, N-Net will be changed to A-Net(Additional Net).  
 
