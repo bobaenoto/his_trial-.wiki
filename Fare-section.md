@@ -1,4 +1,4 @@
-## Tariff creation:Fare section 
+## Tariff creation: Fare section 
 ### **Fare section**
 ![tariff creation_fare](https://github.com/bobaenoto/his_trial-/assets/133837467/fca9f71b-1e54-44cd-9cc2-8ca22f059bff)
 * The user can enter multiple fares for different seasonality date ranges.
