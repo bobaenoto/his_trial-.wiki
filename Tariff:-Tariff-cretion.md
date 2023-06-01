@@ -20,12 +20,12 @@ Tariff holds the N-Net amount. After applying rules in the S2 layer, N-Net will 
 * N-Net amount(Natural Net):N-NET stands for Natural NET. It is an origin NET for airlines 
 * A-Net(Additional Net): A-NET stands for Additional NET. It is a NET marked up by HIS. HIS uses A-NET within the HIS group.
 
-## Work flows
+## Workflows
 
-### Tariff creation
+### Tariff Creation
 The user is prompted to enter the following data for the basic configuration of the fare.
 
-### Sections in the creation 
+### Sub-sections 
 Below are the names of the sections and links to their detailed pages. Click on the section you want to read.
 
 * [General section](https://github.com/bobaenoto/his_trial-/wiki/General-section)
