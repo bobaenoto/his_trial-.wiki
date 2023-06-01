@@ -3,8 +3,7 @@ Tariff configures the exclusive fare-related information based on the contract w
 This use case describes the operations required for configuring tariff fares and associated rules in Artemis. 
 
 # Use-case diagram
-## Configuring Tariff creation 
-
+### Configuring Tariff creation 
 ```mermaid  
 graph LR  
 A((User)) ----> B([Add/create mapping profile])  
