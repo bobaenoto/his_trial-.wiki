@@ -17,8 +17,9 @@ A((User)) ----> B([Add/create mapping profile])
 
 ### Triggers
 This use case is invoked by the user when he/she chooses the option to **Add Tariff data**.     
-Tariff holds the N-Net amount(Natural Net) i.e. the original amount from airlines.    
-After applying rules in the S2 layer, N-Net will be changed to A-Net(Additional Net).  
+Tariff holds the N-Net amount. After applying rules in the S2 layer, N-Net will be changed to A-Net.  
+* N-Net amount(Natural Net):N-NET stands for Natural NET. It is an origin NET for airlines 
+* A-Net(Additional Net): A-NET stands for Additional NET. It is a NET marked up by HIS. HIS uses A-NET within the HIS group.
 
 ## Work flows
 
