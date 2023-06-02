@@ -2,8 +2,8 @@
 The user is prompted to enter the following data for the basic configuration of the fare.
 
 ## Sub-sections 
-User needs to input data in following sections below to Create Tariff.
-Below are the names of the sections and links to their detailed pages. Click the section you want to read.
+Tariff create consists of the following subsections.   
+For more information on each SECTION, please click on the links below.
 
 * [General section](https://github.com/bobaenoto/his_trial-/wiki/General-section)
 * [Fare section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
