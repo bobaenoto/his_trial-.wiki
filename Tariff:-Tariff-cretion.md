@@ -1,32 +1,9 @@
-# Tariff creation
-Tariff configures the exclusive fare-related information based on the contract with suppliers.
-This use case describes the operations required for configuring tariff fares and associated rules in Artemis. 
-
-# Use-case diagram
-### Configuring Tariff creation 
-```mermaid  
-graph LR  
-A((User)) ----> B([Add/create mapping profile])  
-
-```
-# Work flow
-### Pre-conditions
-* Artemis system is up and running.
-* Purchasing department user is logged in.
-
-### Triggers
-This use case is invoked by the user when he/she chooses the option to **Add Tariff data**.     
-Tariff holds the N-Net amount. After applying rules in the S2 layer, N-Net will be changed to A-Net.  
-* N-Net amount(Natural Net):N-NET stands for Natural NET. It is an origin NET for airlines 
-* A-Net(Additional Net): A-NET stands for Additional NET. It is a NET marked up by HIS. HIS uses A-NET within the HIS group.
-
-## Workflows
-
-### Tariff Creation
+## Tariff creation
 The user is prompted to enter the following data for the basic configuration of the fare.
 
-### Sub-sections 
-Below are the names of the sections and links to their detailed pages. Click on the section you want to read.
+## Sub-sections 
+User needs to input data in following sections below to Create Tariff.
+Below are the names of the sections and links to their detailed pages. Click the section you want to read.
 
 * [General section](https://github.com/bobaenoto/his_trial-/wiki/General-section)
 * [Fare section](https://github.com/bobaenoto/his_trial-/wiki/Fare-section)
