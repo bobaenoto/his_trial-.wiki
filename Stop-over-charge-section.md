@@ -1,13 +1,15 @@
 ## Tariff creation: Stop over charge section  
 ### **Stop over charge section**
 
-![stopover](https://github.com/bobaenoto/his_trial-/assets/133837467/28d72362-b6ec-4c8a-8e0a-196f551326c8)             
-Stop over charge is an additional charge when you stay in a connecting city for more than 24 hours. You will not get charged if the stay is less than 24 hours.        
+* Stop over charge is an additional charge when you stay in a connecting city for more than 24 hours. You will not get charged if the stay is less than 24 hours.        
 _e.g._<br>
 _HND-DEL-TRV: 100,000 Yen_<br>
 _Stop over charge in DEL: 5,000 Yen_<br>
 _Total Fare: 105,000 Yen if a customer stays in DEL for more than 24 hours._<br>
 _* This is just an example, sometimes Stopover charge is 0 yen in the first stopover._<br> 
+* This section sets charges that apply to legs. (sectors)​
+
+![stopover](https://github.com/bobaenoto/his_trial-/assets/133837467/28d72362-b6ec-4c8a-8e0a-196f551326c8)             
 
 |Field name|Descriptions/Remarks|  
 |-------------------------------|-----------------------------| 
