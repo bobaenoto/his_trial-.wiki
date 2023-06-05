@@ -1,7 +1,8 @@
 ## Tariff creation: On-day section   
 
 ### On-Day section
-On-Day section section allows you to adjust tariff(an additional charge) on dates specified by user.<br>
+* On-Day section section allows you to adjust tariff(an additional charge) on dates specified by user.<br>
+* Actual screen copy is as shown below.<br>
 
 ![tariff creation_On-day](https://github.com/bobaenoto/his_trial-/assets/133837467/c64c2830-ced9-4f31-9dc8-1201a6526612)
 _Fields marked with `*` are Mandatory fields._<br>
