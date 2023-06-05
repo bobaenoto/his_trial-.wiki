@@ -11,7 +11,7 @@
 <br>   - [Add-on section](https://github.com/bobaenoto/his_trial-/wiki/Add-On-charge-section) 
 <br>   - [Specific Flight Charge section](https://github.com/bobaenoto/his_trial-/wiki/Specific-flight-charge-section) 
 <br>   - [Rule](https://github.com/bobaenoto/his_trial-/wiki/Rule) 
-<br>   - [Blackout Dates section](https://github.com/bobaenoto/his_trial-/wiki/Blackout-Dates-section)  
+<br>   - [Black out section](https://github.com/bobaenoto/his_trial-/wiki/Black-out-section)  
     * [Tariff Listing](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-listing)
     * [Configurations](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-configuration)
   * [**Inventory**](https://github.com/bobaenoto/his_trial-/wiki/Inventory-Management)
