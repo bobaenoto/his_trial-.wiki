@@ -42,11 +42,11 @@ _e.g.<br>_
 `Rule 1| Min stay = 20 days, Max stay = not specified `<br>
 `Rule 2| Min stay = 15 days, Max stay = not specified `<br>
 
-If a customer requests the schedule as follows,<br>
+_If a customer requests the schedule as follows,_<br>
 `Slice1 (Onward slice): Segment1 (international)|Departure date: 1 May`<br>
 `Slice2 (Return slice): Segment1 (international)|Departure date: 20 May`<br>
 
-If you apply each rule to the schedule, the calculation will be as follow,<br>
+_If you apply each rule to the schedule, the calculation will be as follow,_<br>
 `Rule 1| 2 May + 20 days = 22 May `<br>
 `Rule 2| 2 May + 15 days = 17 May `<br>
 _Only **rule 2** will be filtered out._<br>
@@ -58,13 +58,14 @@ _e.g.<br>_
 `Rule 1| Min stay = not specified, Max stay = 25 days `<br>
 `Rule 2| Min stay = not specified, Max stay = 15 days `<br>
 
-If a customer requests the schedule as follows,<br>
+_If a customer requests the schedule as follows,_<br>
 `Slice1 (Onward slice): Segment1 (international)|Departure date: 1 May`<br>
 `Slice2 (Return slice): Segment1 (international)|Departure date: 20 May`<br>
 
-If you apply each rule to the schedule, the calculation will be as follow,<br>
+_If you apply each rule to the schedule, the calculation will be as follow,_<br>
 `Rule 1| 2 May + 25 days = 27 May `<br>
 `Rule 2| 2 May + 15 days = 17 May `<br>
 _Only **rule 1** will be filtered out._<br>
 <br>
+
 
