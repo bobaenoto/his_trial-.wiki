@@ -18,4 +18,15 @@
 |**Reservation OSI** |XXX  |
 
 ### **Detailed policy and examples of how the rule applies**
+When building the product, the system checks Advance Purchase days for each rule and calculates the available purchase date by the departure date. The system discards any rule with Advance purchase date before Booking Date/Search Date (current date) as it does not match the schedule. <br>
+_e.g.<br>_
+`Rule 1| Booking date range: 25-04-2023 to 30-04-2023| Advance purchase days: 5 days`<br>
+`Rule 2| Booking date range: 25-04-2023 to 30-04-2023| Advance purchase days: 6 days`<br>
 
+_If the user requests the departure date of the first segment in the first slice is_
+`05-05-2023`<br>
+_Advance purchase days are the number of days before the departure date by which the ticket should be purchased, which means the ticket cannot be purchased after this date. If you look at the above case, <br>_
+`Rule 1:The ticket cannot be issued after 30-04-2023`<br> 
+`Rule 2:The ticket cannot be issued after 29-04-2023`<br> 
+
+_If a customer starts booking on 30-04-2023, only **rule 2** will be filtered out._
