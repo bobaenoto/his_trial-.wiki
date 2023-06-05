@@ -1,7 +1,8 @@
 ## Tariff creation: General section
 
 ### **General section**　　
-
+* Actual screen copy is as shown below.<br>
+      
 ![tariff creation](https://github.com/bobaenoto/his_trial-/assets/133837467/44983a4e-135b-4f6c-8651-fb611fea8998)
 _*Fields marked with `*` are Mandatory fields._  
 |Field name|Descriptions/Remarks|  
