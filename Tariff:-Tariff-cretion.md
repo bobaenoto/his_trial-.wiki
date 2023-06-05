@@ -15,5 +15,5 @@ For more information on each SECTION, please click on the links below.
 * [Add-on section](https://github.com/bobaenoto/his_trial-/wiki/Add-On-charge-section) 
 * [Specific Flight Charge section](https://github.com/bobaenoto/his_trial-/wiki/Specific-flight-charge-section) 
 * [Rule](https://github.com/bobaenoto/his_trial-/wiki/Rule)
-* [Blackout Dates section](https://github.com/bobaenoto/his_trial-/wiki/Blackout-Dates-section)  
+* [Black out section](https://github.com/bobaenoto/his_trial-/wiki/Black-out-section) 
 
