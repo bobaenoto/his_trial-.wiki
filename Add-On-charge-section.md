@@ -1,12 +1,15 @@
 ## Tariff creation: Add-On charge section
 
 ### Add-On charge section
- ![addon](https://github.com/bobaenoto/his_trial-/assets/133837467/e3734f5e-15cd-43a6-8a59-78a342ca1ac2)
 * ADD-ON charge is an additional charge when a flight is added to go to a departure point configured in Tariff.<br>
 _e.g._ <br>
 _HND-DEL: 100,000 yen, add-on charge is 5,000 yen._<br>
 _FUK-HND: 5,000 yen_<br>
 _FUK-HND-DEL becomes 105,000 yen._<br>  
+* Actual screen copy is as shown below.
+ 
+ ![addon](https://github.com/bobaenoto/his_trial-/assets/133837467/e3734f5e-15cd-43a6-8a59-78a342ca1ac2)
+
 
 |Field name|Descriptions/Remarks|  
 |-------------------------------|-----------------------------| 
