@@ -14,6 +14,6 @@ For more information on each SECTION, please click on the links below.
 * [Buy Up Charge section](https://github.com/bobaenoto/his_trial-/wiki/Buy-up-charge-section)
 * [Add-on section](https://github.com/bobaenoto/his_trial-/wiki/Add-On-charge-section) 
 * [Specific Flight Charge section](https://github.com/bobaenoto/his_trial-/wiki/Specific-flight-charge-section) 
-* [Advanced Purchase Days section](https://github.com/bobaenoto/his_trial-/wiki/Advanced-Purchase-Days) 
+* [Rule](https://github.com/bobaenoto/his_trial-/wiki/Rule)
 * [Blackout Dates section](https://github.com/bobaenoto/his_trial-/wiki/Blackout-Dates-section)  
 
