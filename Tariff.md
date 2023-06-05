@@ -12,7 +12,6 @@ A((User)) ----C(List/Search Tariff)
 C(List/Search Tariff) --- D([Copy Tariff]) 
 C(List/Search Tariff) --- E([Modify Tariff]) 
 C(List/Search Tariff) --- F([Delete Tariff])  
-C(List/Search Tariff) --- G([Activate/Inactivate Tariff]) 
 ```
 # Work flow
 ### Pre-conditions
