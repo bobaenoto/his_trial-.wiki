@@ -1,8 +1,10 @@
 ## Tariff creation: Sector charge section
 
 ### Sector charge section
-![sector](https://github.com/bobaenoto/his_trial-/assets/133837467/afae03da-a1af-413c-952f-b5b58781ccb7)
 * This section sets charges that apply to legs. (sectors)​
+* Actual screen copy is as shown below.<br>
+
+![sector](https://github.com/bobaenoto/his_trial-/assets/133837467/afae03da-a1af-413c-952f-b5b58781ccb7)
 
 |Field name|Descriptions/Remarks|  
 |-------------------------------|-----------------------------| 
