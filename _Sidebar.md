@@ -10,7 +10,7 @@
 <br>   - [Buy Up Charge section](https://github.com/bobaenoto/his_trial-/wiki/Buy-up-charge-section)
 <br>   - [Add-on section](https://github.com/bobaenoto/his_trial-/wiki/Add-On-charge-section) 
 <br>   - [Specific Flight Charge section](https://github.com/bobaenoto/his_trial-/wiki/Specific-flight-charge-section) 
-<br>   - [Rule](https://github.com/bobaenoto/his_trial-/wiki/Rule) 
+<br>   - [Rule section](https://github.com/bobaenoto/his_trial-/wiki/Rule) 
 <br>   - [Black out section](https://github.com/bobaenoto/his_trial-/wiki/Black-out-section)  
     * [Tariff Listing](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-listing)
     * [Configurations](https://github.com/bobaenoto/his_trial-/wiki/Tariff:-Tariff-configuration)
