@@ -3,7 +3,8 @@
 * User applies rules for restriction and advance purchase details to specific booking classes.
 * Rule is an optional section in tariff configuration.  
 * Booking class is automatically populated in Rule section from fare section. Also, user can specify the booking class to which Rule is to be applied. 
-* Actual screen copy is as shown below.
+* Actual screen copy is as shown below. 
+                                    
 ![rule](https://github.com/bobaenoto/his_trial-/assets/133837467/5060f4e0-a200-49ba-bd7c-4086785d5fc5)
 
 
