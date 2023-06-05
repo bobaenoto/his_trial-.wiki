@@ -1,13 +1,14 @@
 ## Tariff creation: Specific flight charge section  
 
 ### **Specific flight charge section**
-![tariff creation_specific flight charge](https://github.com/bobaenoto/his_trial-/assets/133837467/4a9ac3f3-9af8-4954-8edb-384cbe92aa21)
 * Specific flight charge means an additional charge charged when using a specified airline flight.<br>
 _e.g.)_<br>
 _HND-ICN : 20,000 yen,_<br>
 _Specific flight charge will apply on JL222_<br>
 _If a customer books JL222, he/she will pay 23,000 yen._<br>  
-
+* Actual screen copy is as shown below.
+ 
+![tariff creation_specific flight charge](https://github.com/bobaenoto/his_trial-/assets/133837467/4a9ac3f3-9af8-4954-8edb-384cbe92aa21)
 |Field name|Descriptions/Remarks|  
 |-------------------------------|-----------------------------| 
 |**Currency**|Dropdown that configures currency used in Specific flight charge section. User can choose Japanese Yen/Dollar/Euro/Rupee for now.|
